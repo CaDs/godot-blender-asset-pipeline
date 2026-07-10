@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "run_id": "my-scene",
+  "status": "iterating",
+  "current_round": 1,
+  "accepted": false,
+  "accepted_at": null,
+  "user_verdict": null,
+  "largest_remaining_defect": "No assembled transit scene or fixed-camera visual baseline exists.",
+  "last_updated": "2026-07-10T22:26:22+00:00",
+  "environment": {
+    "schema_version": 1,
+    "checked_at": "2026-07-10T22:24:23+00:00",
+    "python": {
+      "path": "/Applications/Xcode.app/Contents/Developer/usr/bin/python3",
+      "version": "3.9.6",
+      "ok": true
+    },
+    "tools": {
+      "blender": {
+        "path": "/opt/homebrew/bin/blender",
+        "version": "Blender 5.1.2",
+        "ok": true
+      },
+      "godot": {
+        "path": "/opt/homebrew/bin/godot",
+        "version": "4.7.stable.official.5b4e0cb0f",
+        "ok": true
+      }
+    },
+    "optional": {
+      "openai_image_generation": "provided by the agent environment; not required for every scene",
+      "interactive_bridges": "optional acceleration; background Blender/Godot commands remain authoritative"
+    }
+  }
+}

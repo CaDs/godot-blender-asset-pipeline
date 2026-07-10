@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+runs/*/sources/raw/
+runs/*/blender/*.blend1
+runs/*/godot/.godot/
+examples/*/godot/.godot/
+examples/*/godot/generated/*.glb
+examples/*/godot/generated/*.import
+examples/*/godot/generated/*.json
+examples/*/captures/*.png
+examples/*/captures/*.json
+examples/relief-garden/concept/fixture.ppm

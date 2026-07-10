@@ -1,0 +1,12 @@
+{
+  "source_id": "replace-me",
+  "role": "concept",
+  "status": "source_only",
+  "provider": "OpenAI image generation or a license-clean asset library",
+  "source_url": "",
+  "license": "",
+  "license_url": "",
+  "prompt": "",
+  "reviewer": "",
+  "review_notes": "Inspect baked light, text, seams, geometry, and intended conversion role."
+}

@@ -1,0 +1,10 @@
+{
+  "brief": "Describe any 3D scene without assuming a genre.",
+  "quality_target": "Name the desired finish and attach references when possible.",
+  "visual_thesis": "Structure, focal hierarchy, materials, history, and silhouette.",
+  "must_have": [],
+  "avoid": [],
+  "success_indicators": [],
+  "banned_failure_modes": [],
+  "reference_roles": ["quality", "composition", "mood", "form", "material"]
+}

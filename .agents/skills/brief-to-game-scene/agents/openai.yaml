@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brief to Game Scene"
+  short_description: "Build and refine Blender-to-Godot scenes"
+  default_prompt: "Use $brief-to-game-scene to turn my scene brief and visual references into an iterated Blender-authored Godot scene with fixed-camera evidence."

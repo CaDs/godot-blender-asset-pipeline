@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "asset_id": "dawn_tram_stop_round_001",
+  "seed": 20260711,
+  "units": "meters",
+  "mesh_objects": 45,
+  "triangles_including_collision": 10716,
+  "materials": [
+    "Painted_Graphite_PBR",
+    "Weathered_Teal_PBR",
+    "Brushed_Aluminum_PBR",
+    "Seat_Vinyl_PBR",
+    "Warm_Transit_Emission",
+    "Cool_Info_Emission",
+    "Rubber_Edge_PBR"
+  ],
+  "collision": "TramStop_Collision is a simplified shelter envelope; Godot creates a matching StaticBody3D.",
+  "lod_strategy": "Round 1 contains LOD0 only. Future distance meshes will reduce roof ribs, bench slats, and signage while retaining roof and sign-disc silhouette.",
+  "dimensions_meters": [
+    8.8,
+    3.65,
+    4.67
+  ],
+  "output": "godot/generated/dawn_tram_stop.glb",
+  "output_sha256": "1ec79072f57acb555c8005f89710f227d1128bd67b0856a279f08244b17a7a39"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "source_id": "reference-1",
+  "registered_at": "2026-07-11T00:00:00+00:00",
+  "path": "sources/approved/1.webp",
+  "sha256": "2c0ae06741ef2faa5112b5ef2e9e6dd64bea100b2d4474d36a9ddeae4288e2d3",
+  "role": "composition",
+  "status": "source_only",
+  "provider": "user-supplied",
+  "source_url": "",
+  "license": "unknown; not approved for runtime use",
+  "license_url": "",
+  "prompt": "",
+  "reviewer": "Codex",
+  "review_notes": "Full-resolution review: use for atmospheric depth, horizon layering, foreground framing, and finish ambition only. Reject for runtime material/decal/mesh conversion: no provenance or license recorded; baked directional light and incompatible fantasy rider, horse, valley, and mountain subject."
+}

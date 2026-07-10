@@ -1,0 +1,4 @@
+Mechanical fixture only: a square stone relief with a rising circular form,
+three wave bands, two protective arcs, no text, no watermark, no perspective.
+This file records intent; the bundled raster is generated deterministically by
+code so the repository does not depend on a remote image service.

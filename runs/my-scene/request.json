@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "run_id": "my-scene",
+  "created_at": "2026-07-10T22:24:23+00:00",
+  "brief": "A rain-soaked retro-futurist tram stop at dawn",
+  "quality_target": "grounded AAA environment art",
+  "deliverable": "navigable Godot scene plus fixed-camera PNG evidence",
+  "genre_and_period": "Near-future, retro-futurist urban transit infrastructure; grounded stylization with no fantasy, medieval, rural, or franchise-specific vocabulary.",
+  "visual_thesis": "A compact, rain-polished platform is framed as a dependable civic machine waking before the city: a heavy cantilevered shelter and glowing timetable create the focal silhouette, while wet pavement, tactile warning strips, cable runs, and a distant elevated rail establish credible use and scale.",
+  "must_have": [
+    "rain-soaked platform and believable puddle/wetness response",
+    "retro-futurist tram shelter with real roof depth, supports, bench, route display, and track-side safety edge",
+    "dawn lighting with warm transit practicals against a cool blue environment",
+    "three frozen evidence cameras: context, approach, and player-eye detail",
+    "hardest rain/low-light and neutral dawn captures at 1920x1080"
+  ],
+  "avoid": [
+    "fantasy or medieval cues from the supplied quality reference",
+    "using the supplied image as a runtime texture or direct asset source",
+    "fake black openings, cube-only shelter reads, texturing that bakes lighting, and obvious repeated props"
+  ],
+  "assumptions": [
+    "The supplied image is a quality/composition reference: retain its layered depth, atmospheric scale, and foreground-to-distance readability, but not its subject, palette, or IP-specific content.",
+    "Round 1 is a deterministic clean-sheet authored-massing pass using only procedural geometry and Godot materials; no paid or unverified third-party assets are used.",
+    "The deliverable will remain deliberately below the requested AAA finish until repeated evidence rounds close the material, density, and environmental-detail gap."
+  ],
+  "references": [
+    {
+      "path": "sources/approved/1.webp",
+      "sha256": "2c0ae06741ef2faa5112b5ef2e9e6dd64bea100b2d4474d36a9ddeae4288e2d3",
+      "role": "composition",
+      "notes": "Reviewed as a quality/composition reference only: use layered foreground/midground/background readability and atmospheric depth. It is rejected for runtime use because its provenance/license is not recorded and it contains a contradictory fantasy subject with baked lighting."
+    }
+  ],
+  "technical": {
+    "engine": "Godot",
+    "dcc": "Blender",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps_floor": 60.0,
+    "free_only": true,
+    "deterministic_seed": 20260711
+  },
+  "evidence_contract": {
+    "fixed_cameras": [
+      "context",
+      "approach",
+      "detail"
+    ],
+    "lighting": [
+      "hardest",
+      "neutral"
+    ],
+    "camera_transforms_frozen_after_round": 1,
+    "user_is_final_gate": true
+  },
+  "success_indicators": [
+    "At all three camera distances, the shelter reads as a constructed transit stop rather than a decorated box.",
+    "Warm/cool dawn contrast and rain sheen remain legible in the hardest and neutral lighting sets.",
+    "All evidence is captured from the assembled Godot runtime at the frozen 1920x1080 cameras."
+  ],
+  "banned_failure_modes": [
+    "primitive-only composition presented as AAA finish",
+    "changed camera transforms between evidence rounds",
+    "acceptance recorded without explicit user approval",
+    "unlicensed reference image used as an albedo, decal, or geometry source"
+  ]
+}

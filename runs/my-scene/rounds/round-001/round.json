@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "round": 1,
+  "created_at": "2026-07-10T22:26:22+00:00",
+  "baseline_round": null,
+  "axis": "structure",
+  "hypothesis": "A deep cantilevered shelter with articulated supports, platform edge, bench, signage, and track context will establish a readable retro-futurist transit identity from context, approach, and player-eye distances.",
+  "primary_defect": "No assembled transit scene or fixed-camera visual baseline exists.",
+  "implementation": [],
+  "asset_reports": [],
+  "captures": [],
+  "technical": {
+    "import_audit": "pending",
+    "performance": "pending",
+    "runtime_errors": []
+  },
+  "judgment": {
+    "level": null,
+    "gain": null,
+    "regression": null,
+    "largest_remaining_defect": null,
+    "decision": null
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "retrieved_at": "2026-07-11T00:00:00+00:00",
+  "research_order": ["repository/run", "license-clean external libraries", "scratch authoring"],
+  "candidates": [
+    {
+      "id": "user-reference-1",
+      "source": "runs/my-scene/sources/approved/1.webp",
+      "license": "unknown",
+      "decision": "reject_runtime_use",
+      "reason": "Contradictory fantasy subject, baked lighting, and unknown provenance; retained only as composition/quality reference."
+    },
+    {
+      "id": "repository-assets",
+      "source": "repository scan",
+      "license": "not applicable",
+      "decision": "no_match",
+      "reason": "No existing retro-futurist transit assets were found."
+    },
+    {
+      "id": "round-1-scratch-geometry",
+      "source": "deterministic Blender and Godot scripts",
+      "license": "project-authored",
+      "decision": "use",
+      "reason": "A small, coherent clean-sheet set can establish structural proof without accepting external terms or importing incompatible visual vocabulary."
+    }
+  ],
+  "source_plan": [
+    {"asset": "shelter, bench, sign, route display, utility pole", "method": "Blender-authored GLB", "runtime_channels": ["base_color", "roughness", "metallic", "emission"]},
+    {"asset": "platform, tracks, puddles, distant viaduct, rain", "method": "Godot-authored procedural runtime geometry", "runtime_channels": ["base_color", "roughness", "metallic", "emission", "transparency"]}
+  ]
+}

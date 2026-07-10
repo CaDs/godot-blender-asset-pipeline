@@ -1,0 +1,13 @@
+{
+  "axis": "composition, materials, structure, naturalism, story/contact, or performance",
+  "hypothesis": "One falsifiable visual claim.",
+  "primary_defect": "The largest defect visible in the baseline.",
+  "captures": ["context", "approach", "detail", "hardest", "neutral"],
+  "judgment": {
+    "level": "primitive_blockout",
+    "gain": "",
+    "regression": "",
+    "largest_remaining_defect": "",
+    "decision": "refine"
+  }
+}

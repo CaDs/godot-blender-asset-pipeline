@@ -1,0 +1,14 @@
+{
+  "asset_id": "replace-me",
+  "source_records": [],
+  "builder": "blender/background script or interactive plus reproducible export",
+  "seed": 0,
+  "dimensions_m": [0, 0, 0],
+  "triangles": 0,
+  "materials": [],
+  "pbr_channels": ["base_color", "normal", "roughness"],
+  "collision": "explicit",
+  "lod_strategy": "explicit or engine automatic",
+  "output_glb": "",
+  "sha256": ""
+}
